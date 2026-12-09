@@ -45,12 +45,14 @@ About Leetcode
 | [0015-3sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/MANI-KUMAR94/DSA/tree/master/0075-sort-colors) |
+| [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MANI-KUMAR94/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/MANI-KUMAR94/DSA/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/MANI-KUMAR94/DSA/tree/master/0169-majority-element) |
 | [0992-subarrays-with-k-different-integers](https://github.com/MANI-KUMAR94/DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -117,6 +119,7 @@ About Leetcode
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0206-reverse-linked-list) |
 ## Recursion
@@ -126,5 +129,6 @@ About Leetcode
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
