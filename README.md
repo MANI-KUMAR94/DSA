@@ -37,6 +37,7 @@ About Leetcode
 | [0015-3sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/MANI-KUMAR94/DSA/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/MANI-KUMAR94/DSA/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
@@ -47,6 +48,7 @@ About Leetcode
 | [0075-sort-colors](https://github.com/MANI-KUMAR94/DSA/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MANI-KUMAR94/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/MANI-KUMAR94/DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/MANI-KUMAR94/DSA/tree/master/0283-move-zeroes) |
@@ -61,6 +63,7 @@ About Leetcode
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/MANI-KUMAR94/DSA/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -125,6 +128,7 @@ About Leetcode
 | [0083-remove-duplicates-from-sorted-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
@@ -141,4 +145,8 @@ About Leetcode
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/MANI-KUMAR94/DSA/tree/master/0202-happy-number) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
