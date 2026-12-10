@@ -48,6 +48,7 @@ About Leetcode
 | [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MANI-KUMAR94/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/MANI-KUMAR94/DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/MANI-KUMAR94/DSA/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
@@ -55,6 +56,7 @@ About Leetcode
 | [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/MANI-KUMAR94/DSA/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/MANI-KUMAR94/DSA/tree/master/0202-happy-number) |
 | [0992-subarrays-with-k-different-integers](https://github.com/MANI-KUMAR94/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 ## Divide and Conquer
 |  |
@@ -134,4 +136,9 @@ About Leetcode
 | ------- |
 | [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/MANI-KUMAR94/DSA/tree/master/0202-happy-number) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/MANI-KUMAR94/DSA/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
