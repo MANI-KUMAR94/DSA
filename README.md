@@ -106,6 +106,7 @@ About Leetcode
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0042-trapping-rain-water) |
+| [0232-implement-queue-using-stacks](https://github.com/MANI-KUMAR94/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0234-palindrome-linked-list) |
 ## Monotonic Stack
 |  |
@@ -158,4 +159,12 @@ About Leetcode
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0148-sort-list) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/MANI-KUMAR94/DSA/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/MANI-KUMAR94/DSA/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
