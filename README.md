@@ -8,6 +8,7 @@ About Leetcode
 | ------- |
 | [0011-container-with-most-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0015-3sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0042-trapping-rain-water) |
@@ -45,6 +46,7 @@ About Leetcode
 | ------- |
 | [0011-container-with-most-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0015-3sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/MANI-KUMAR94/DSA/tree/master/0075-sort-colors) |
