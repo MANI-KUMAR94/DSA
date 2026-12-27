@@ -44,6 +44,7 @@ About Leetcode
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/MANI-KUMAR94/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -83,6 +84,7 @@ About Leetcode
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/MANI-KUMAR94/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MANI-KUMAR94/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -183,6 +185,7 @@ About Leetcode
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/MANI-KUMAR94/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/MANI-KUMAR94/DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/MANI-KUMAR94/DSA/tree/master/0125-valid-palindrome) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MANI-KUMAR94/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -191,4 +194,8 @@ About Leetcode
 | ------- |
 | [0020-valid-parentheses](https://github.com/MANI-KUMAR94/DSA/tree/master/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MANI-KUMAR94/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/MANI-KUMAR94/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
