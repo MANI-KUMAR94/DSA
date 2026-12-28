@@ -25,6 +25,7 @@ About Leetcode
 | [0283-move-zeroes](https://github.com/MANI-KUMAR94/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/MANI-KUMAR94/DSA/tree/master/0485-max-consecutive-ones) |
 | [0713-subarray-product-less-than-k](https://github.com/MANI-KUMAR94/DSA/tree/master/0713-subarray-product-less-than-k) |
+| [0977-squares-of-a-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/MANI-KUMAR94/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/MANI-KUMAR94/DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Backtracking
@@ -43,6 +44,7 @@ About Leetcode
 | [0088-merge-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/MANI-KUMAR94/DSA/tree/master/0169-majority-element) |
+| [0977-squares-of-a-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -64,6 +66,7 @@ About Leetcode
 | [0283-move-zeroes](https://github.com/MANI-KUMAR94/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/MANI-KUMAR94/DSA/tree/master/0344-reverse-string) |
 | [0647-palindromic-substrings](https://github.com/MANI-KUMAR94/DSA/tree/master/0647-palindromic-substrings) |
+| [0977-squares-of-a-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
