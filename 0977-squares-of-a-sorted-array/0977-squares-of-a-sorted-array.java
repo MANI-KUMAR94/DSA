@@ -1,19 +1,17 @@
 class Solution {
     public int[] sortedSquares(int[] nums) {
+        int[] arr = new int[nums.length];
         int l = 0;
         int r = nums.length-1;
-
-        while(l < r){
-            nums[l] = nums[l] * nums[l];
-            nums[r] = nums[r] * nums[r];
-            l++;
-            r--;
+        for(int i=nums.length-1;i>=0;i--){
+            if(Math.abs(nums[l]) > Math.abs(nums[r])){
+                arr[i] = nums[l]*nums[l];
+                l++;
+            }else{
+                arr[i] = nums[r]*nums[r];
+                r--;
+            }
         }
-        if(l == r){
-            nums[l] = nums[l]*nums[l];
-
-        }
-        Arrays.sort(nums);
-        return nums;
+        return arr;
     }
 }
