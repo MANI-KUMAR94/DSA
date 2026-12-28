@@ -16,6 +16,7 @@ About Leetcode
 | [0047-permutations-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/MANI-KUMAR94/DSA/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/MANI-KUMAR94/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MANI-KUMAR94/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MANI-KUMAR94/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -39,6 +40,7 @@ About Leetcode
 | [0015-3sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/MANI-KUMAR94/DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/MANI-KUMAR94/DSA/tree/master/0169-majority-element) |
 ## Two Pointers
@@ -51,6 +53,7 @@ About Leetcode
 | [0042-trapping-rain-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/MANI-KUMAR94/DSA/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/MANI-KUMAR94/DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/MANI-KUMAR94/DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
