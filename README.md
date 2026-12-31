@@ -13,6 +13,7 @@ About Leetcode
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0040-combination-sum-ii) |
+| [0041-first-missing-positive](https://github.com/MANI-KUMAR94/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/MANI-KUMAR94/DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/MANI-KUMAR94/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0047-permutations-ii) |
@@ -78,6 +79,7 @@ About Leetcode
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/MANI-KUMAR94/DSA/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/MANI-KUMAR94/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/MANI-KUMAR94/DSA/tree/master/0169-majority-element) |
