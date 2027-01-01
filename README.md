@@ -28,6 +28,7 @@ About Leetcode
 | [0209-minimum-size-subarray-sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/MANI-KUMAR94/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/MANI-KUMAR94/DSA/tree/master/0485-max-consecutive-ones) |
+| [0643-maximum-average-subarray-i](https://github.com/MANI-KUMAR94/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/MANI-KUMAR94/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/MANI-KUMAR94/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/MANI-KUMAR94/DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -146,6 +147,7 @@ About Leetcode
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/MANI-KUMAR94/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/MANI-KUMAR94/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/MANI-KUMAR94/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/MANI-KUMAR94/DSA/tree/master/1004-max-consecutive-ones-iii) |
