@@ -27,6 +27,7 @@ About Leetcode
 | [0169-majority-element](https://github.com/MANI-KUMAR94/DSA/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0219-contains-duplicate-ii) |
+| [0239-sliding-window-maximum](https://github.com/MANI-KUMAR94/DSA/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/MANI-KUMAR94/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/MANI-KUMAR94/DSA/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/MANI-KUMAR94/DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -155,6 +156,7 @@ About Leetcode
 | [0003-longest-substring-without-repeating-characters](https://github.com/MANI-KUMAR94/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/MANI-KUMAR94/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/MANI-KUMAR94/DSA/tree/master/0219-contains-duplicate-ii) |
+| [0239-sliding-window-maximum](https://github.com/MANI-KUMAR94/DSA/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/MANI-KUMAR94/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/MANI-KUMAR94/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/MANI-KUMAR94/DSA/tree/master/0904-fruit-into-baskets) |
@@ -210,10 +212,12 @@ About Leetcode
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/MANI-KUMAR94/DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/MANI-KUMAR94/DSA/tree/master/0239-sliding-window-maximum) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/MANI-KUMAR94/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/MANI-KUMAR94/DSA/tree/master/0239-sliding-window-maximum) |
 ## String
 |  |
 | ------- |
@@ -234,4 +238,12 @@ About Leetcode
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MANI-KUMAR94/DSA/tree/master/0005-longest-palindromic-substring) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/MANI-KUMAR94/DSA/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/MANI-KUMAR94/DSA/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
